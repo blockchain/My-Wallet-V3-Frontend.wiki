@@ -1,5 +1,7 @@
 # Javascript Console
 
+## Pay to multiple addresses
+
 ```js
 p = new Blockchain.Payment(Blockchain.MyWallet.wallet)
 
