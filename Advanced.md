@@ -6,7 +6,7 @@
 p = new Blockchain.Payment(Blockchain.MyWallet.wallet)
 
 p
-  .to(['1Fhy1dVmLqVEPz6nbosBtoHV8qB6yvRmWw', '1MQa8fdy9EH8Vd954uhzKeXa2BLWiFSmuR'])
+  .to(['17PyNLdT8rpiaNEBLg4D2FHWPJiUzz3bbZ', '17PyNLdT8rpiaNEBLg4D2FHWPJiUzz3bbZ'])
   .from(0)
   .amount([30000, 30000]) // In Satoshi
   .build()
